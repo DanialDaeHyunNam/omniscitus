@@ -79,3 +79,11 @@ units:
     session_count: 3
     title: "Launch prep — thesis reframe + SEO + analytics"
     file: "devops/2026-04-14-launch-prep-and-seo.md"
+  - id: handoff-skill
+    domain: devops
+    status: open
+    created: "2026-07-21"
+    last_updated: "2026-07-21"
+    session_count: 1
+    title: "Handoff skill — continuation prompt for next session"
+    file: "devops/2026-07-21-handoff-skill.md"

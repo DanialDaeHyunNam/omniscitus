@@ -1,9 +1,15 @@
 version: 1
-updated: "2026-04-14"
+updated: 2026-07-21T04:39:14.684Z
+
+files:
   ".claude-plugin/marketplace.json":
     status: active
-    source: claude
-    created: "2026-04-04"
-    last_modified: "2026-04-14"
-    change_count: 16
+    source: "claude"
+    created: 2026-04-04
+    last_modified: 2026-07-21T04:39:14.684Z
+    change_count: 17
     purpose: "omniscitus config."
+    change_log:
+      - date: 2026-07-21T04:39:14.684Z
+        action: edit
+        source: "claude:Dan"

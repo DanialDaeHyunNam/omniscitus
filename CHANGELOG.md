@@ -2,6 +2,12 @@
 
 All notable changes to omniscitus. Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
+## [0.9.0] — 2026-07-21
+
+### Added
+
+- **New `/handoff` skill — a copy-paste continuation prompt for the next session.** When the context window fills up or a fresh session is warranted mid-work, `/handoff` distills the session into a single pasteable block — what this is, where things stand, decisions already made (so the next session doesn't re-litigate them), remaining tasks in priority order, the immediate next action, relevant files, and how to verify — then points to the backing history unit for full detail. It becomes the third daily verb alongside `/wrap-up` (save to disk) and `/follow-up` (review across units): `/handoff` transfers state to the next context. Golden path is `/wrap-up` → `/handoff` → copy → `/clear` → paste. The skill never clears context itself (a user action); when the session hasn't been wrapped up yet it emits a non-blocking ⚠️ note and still generates. Prompt language follows the project's history-unit convention. `/wrap-up`'s final report, the README command table, and the docs command list now surface it.
+
 ## [0.8.3] — 2026-04-23
 
 ### Added
