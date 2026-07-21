@@ -1,44 +1,64 @@
 version: 1
-updated: "2026-04-14"
+updated: 2026-07-21T04:39:20.743Z
+
+files:
   ".gitignore":
     status: active
-    source: claude
-    created: "2026-04-04"
-    last_modified: "2026-04-10"
+    source: "claude"
+    created: 2026-04-04
+    last_modified: 2026-04-10
     change_count: 3
     purpose: "Git ignore rules."
+    change_log:
+      []
   "CHANGELOG.md":
     status: active
-    source: claude
-    created: "2026-04-04"
-    last_modified: "2026-04-14"
-    change_count: 8
+    source: "claude"
+    created: 2026-04-04
+    last_modified: 2026-07-21T04:39:20.743Z
+    change_count: 9
     purpose: "Changelog"
-  "LICENSE":
+    change_log:
+      - date: 2026-07-21T04:39:20.743Z
+        action: edit
+        source: "claude:Dan"
+  LICENSE:
     status: active
-    source: claude
-    created: "2026-04-04"
-    last_modified: "2026-04-04"
+    source: "claude"
+    created: 2026-04-04
+    last_modified: 2026-04-04
     change_count: 1
     purpose: "Project license."
+    change_log:
+      []
   "README.md":
     status: active
-    source: claude
-    created: "2026-04-04"
-    last_modified: "2026-04-14"
-    change_count: 14
+    source: "claude"
+    created: 2026-04-04
+    last_modified: 2026-07-21T03:18:13.482Z
+    change_count: 15
     purpose: "omniscitus"
+    change_log:
+      - date: 2026-07-21T03:18:13.482Z
+        action: edit
+        source: "claude:Dan"
   "package.json":
     status: active
-    source: claude
-    created: "2026-04-04"
-    last_modified: "2026-04-14"
-    change_count: 8
+    source: "claude"
+    created: 2026-04-04
+    last_modified: 2026-07-21T04:39:05.515Z
+    change_count: 9
     purpose: "The maintenance layer your codebase deserves."
+    change_log:
+      - date: 2026-07-21T04:39:05.515Z
+        action: edit
+        source: "claude:Dan"
   "vercel.json":
     status: active
-    source: claude
-    created: "2026-04-04"
-    last_modified: "2026-04-04"
+    source: "claude"
+    created: 2026-04-04
+    last_modified: 2026-04-04
     change_count: 1
     purpose: ""
+    change_log:
+      []

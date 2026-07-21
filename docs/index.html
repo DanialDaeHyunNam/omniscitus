@@ -1415,6 +1415,7 @@ section {
             <tbody>
               <tr><td>/wrap-up</td><td>Record session into topic-based units</td></tr>
               <tr><td>/follow-up</td><td>Review pending tasks across units</td></tr>
+              <tr><td>/handoff</td><td>Copy-paste prompt to continue in a fresh session after /clear</td></tr>
               <tr><td>/blueprint-sync</td><td>Sync blueprints with filesystem</td></tr>
               <tr><td>/birdview</td><td>Visual dashboard at localhost:3777</td></tr>
             </tbody>
@@ -1642,7 +1643,7 @@ const DEMO = {
       name: 'Skills', color: '#6ee7b7',
       dir: [1.0, 0.35, 0.4],
       nodes: [
-        '/wrap-up', '/follow-up', '/migrate', '/birdview',
+        '/wrap-up', '/follow-up', '/handoff', '/migrate', '/birdview',
         '/cloud-setup', '/team-init', '/ontology-init', '/blueprint-sync'
       ]
     },

@@ -306,6 +306,8 @@ Output:
 📊 Blueprint: {N} purposes filled
 
 Next session: /follow-up to check pending tasks.
+Continuing this work right now? /handoff gives you a copy-paste prompt to carry
+all of today's context into a fresh session before you /clear.
 ```
 
 **First wrap-up only** — if `_index.yaml` had zero units before this wrap-up (i.e., this is the very first unit ever created, not after `/migrate` which pre-populates units), append:

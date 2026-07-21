@@ -111,6 +111,7 @@ If blueprints aren't being created automatically when you edit files:
 |---|---|
 | `/wrap-up` | Record session work into topic-based knowledge units |
 | `/follow-up` | Review pending tasks across all open units |
+| `/handoff` | Generate a copy-paste prompt to continue this work in a fresh session after `/clear` |
 | `/blueprint-sync` | Sync blueprints with the current filesystem |
 | `/birdview` | Start visual admin dashboard at `localhost:3777` |
 
